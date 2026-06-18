@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+<script> scr ="dashboardjs.js"</script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <img src="assets/logo.png" class="logo">
+  <nav>
+    <a href="homepage/homepage.html">Home</a>
+    <a href="battle/battle.html">Daily Battle</a>
+    <a href="dashboard.html" class="active">Dashboard</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <h1 class="dash-title">📊 City Dashboard</h1>
+
+  <!-- Summary Cards -->
+  <section class="stats-grid">
+    <div class="stat-card">
+      <p>Total Issues</p>
+      <h2 id="totalIssues">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Open Issues</p>
+      <h2 id="openIssues">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Resolved Issues</p>
+      <h2 id="resolvedIssues">0</h2>
+    </div>
+  </section>
+
+  <!-- Area Wise -->
+  <section class="data-section">
+    <h2>🏙 Area-wise Issues</h2>
+    <table class="data-table" id="areaTable">
+      <tr>
+        <th>Area</th>
+        <th>Total Issues</th>
+        <th>Status</th>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Department Wise -->
+  <section class="data-section">
+    <h2>🏢 Department-wise Performance</h2>
+    <table class="data-table" id="deptTable">
+      <tr>
+        <th>Department</th>
+        <th>Resolved</th>
+        <th>Performance</th>
+      </tr>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  <p>Smart Issue Reporting • Dashboard</p>
+</footer>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

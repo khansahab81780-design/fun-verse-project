@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Battle</title>
+<link rel="stylesheet" href="battle.css">
+<script src="battle.js"></script>
+
+</head>
+
+<body>
+
+<header class="site-header">
+  <img src="assets/logo.png" class="logo">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="daily-battle.html" class="active">Daily Battle</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <h1 class="battle-title">🔥 Daily Battle – Today’s Performance</h1>
+
+  <!-- Battle Cards -->
+  <div class="battle-grid">
+
+    <div class="battle-card winner">
+      <h2>Sector 3, Noida</h2>
+      <p>Issues Resolved</p>
+      <h3>42</h3>
+      <span class="badge">🏆 Winner</span>
+    </div>
+
+    <div class="battle-card">
+      <h2>Sector 5, Noida</h2>
+      <p>Issues Resolved</p>
+      <h3>31</h3>
+    </div>
+
+    <div class="battle-card">
+      <h2>Sector 7, Noida</h2>
+      <p>Issues Resolved</p>
+      <h3>18</h3>
+    </div>
+
+  </div>
+
+  <!-- Department Battle -->
+  <h2 class="sub-title">⚔ Department Battle</h2>
+
+  <table class="battle-table">
+    <tr>
+      <th>Department</th>
+      <th>Resolved Today</th>
+      <th>Status</th>
+    </tr>
+    <tr class="winner-row">
+      <td>Road</td>
+      <td>20</td>
+      <td>🔥 Leading</td>
+    </tr>
+    <tr>
+      <td>Water</td>
+      <td>14</td>
+      <td>Normal</td>
+    </tr>
+    <tr>
+      <td>Electricity</td>
+      <td>9</td>
+      <td>Slow</td>
+    </tr>
+  </table>
+
+</main>
+
+<footer>
+  <p>Updated Daily • Smart Issue Reporting</p>
+</footer>
+
+</body>
+</html>

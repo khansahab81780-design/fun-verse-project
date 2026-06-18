@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FunVerse — Home</title>
+    <link rel="stylesheet" href="homecss.css">
+
+  <!-- Basic styling -->
+
+</head>
+<body>
+
+  <div class="container" id="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">FunVerse</div>
+      <div class="search-wrap" role="search" aria-label="Search">
+        <span class="search-icon">🔍</span>
+        <input id="searchInput" placeholder="Search creators, challenges..." />
+      </div>
+    </header>
+
+    <!-- Mood selector -->
+    <div class="mood-bar" id="moodBar" aria-label="Mood selector">
+      <!-- chips inserted by JS -->
+    </div>
+
+    <!-- Feed -->
+    <main class="feed" id="feed" aria-live="polite">
+      <!-- cards inserted by JS -->
+    </main>
+
+    <!-- Bottom nav -->
+    <nav class="bottom-nav" aria-label="Bottom Navigation">
+      <div class="nav-item" data-route="home"><div class="icon">🏠</div><div class="label">Home</div></div>
+      <div class="nav-item" data-route="battle"><div class="icon">⚔️</div><div class="label">Battle</div></div>
+      <div class="nav-item" data-route="challenge"><div class="icon">🎯</div><div class="label">Challenge</div></div>
+      <div class="nav-item" data-route="story"><div class="icon">📝</div><div class="label">Story</div></div>
+      <div class="nav-item" data-route="events"><div class="icon">📍</div><div class="label">Events</div></div>
+      <div class="nav-item" data-route="profile"><div class="icon">👤</div><div class="label">Profile</div></div>
+    </nav>
+  </div>
+
+  <!-- JavaScript: mood switching + feed generation -->
+    <script src="homejs.js"></script>
+</body>
+</html>

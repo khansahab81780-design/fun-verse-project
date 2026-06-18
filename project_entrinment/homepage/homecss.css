@@ -1,0 +1,183 @@
+
+    :root{
+      --accent: #ff3b6a;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --muted: #6b6b6b;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 6px 18px rgba(20,20,30,0.06);
+      --radius: 14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background: linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+      color:#111;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      flex-direction:column;
+      font-size:16px;
+    }
+
+    /* Header */
+    .header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:18px 20px;
+      gap:12px;
+      background: transparent;
+    }
+    .logo {
+      font-weight:800;
+      font-size:22px;
+      color:var(--accent);
+      letter-spacing:0.3px;
+    }
+    .search-wrap{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      background:var(--card);
+      padding:8px 12px;
+      border-radius:999px;
+      box-shadow: var(--shadow);
+      border:1px solid rgba(0,0,0,0.03);
+    }
+    .search-wrap input{
+      border:0;
+      outline:0;
+      width:140px;
+      font-size:14px;
+      background:transparent;
+    }
+    .search-icon{ font-size:18px }
+
+    /* Mood selector */
+    .mood-bar{
+      display:flex;
+      gap:10px;
+      padding:12px 12px;
+      overflow:auto;
+    }
+    .mood-chip{
+      white-space:nowrap;
+      padding:10px 16px;
+      border-radius:999px;
+      background: #f2f2f6;
+      font-weight:600;
+      cursor:pointer;
+      border:1px solid rgba(0,0,0,0.03);
+      transition:all .18s ease;
+      user-select:none;
+    }
+    .mood-chip.active{
+      background: linear-gradient(90deg,var(--accent), #ff6b85);
+      color:white;
+      transform:translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255,59,106,0.12);
+    }
+
+    /* Feed */
+    .feed{
+      padding:12px;
+      flex:1;
+      overflow:auto;
+    }
+    .card{
+      background:var(--card);
+      border-radius: var(--radius);
+      margin-bottom:18px;
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      border:1px solid rgba(0,0,0,0.03);
+    }
+    .card img{
+      display:block;
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+    .card-body{
+      padding:12px 14px;
+    }
+    .caption{
+      font-weight:600;
+      margin-bottom:6px;
+    }
+    .meta{
+      font-size:13px;
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:8px;
+    }
+    .actions{
+      display:flex;
+      gap:12px;
+      margin-top:10px;
+    }
+    .btn{
+      padding:8px 12px;
+      border-radius:10px;
+      background:#fafafa;
+      border:1px solid rgba(0,0,0,0.04);
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn.vote{
+      background: linear-gradient(90deg,var(--accent), #ff6b85);
+      color:white;
+      border:0;
+    }
+
+    /* Bottom nav */
+    .bottom-nav{
+      display:flex;
+      justify-content:space-around;
+      align-items:center;
+      padding:10px 0;
+      background:rgba(255,255,255,0.9);
+      border-top:1px solid rgba(0,0,0,0.04);
+      position:sticky;
+      bottom:0;
+      z-index:30;
+      gap:6px;
+    }
+    .nav-item{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      font-size:14px;
+      color:#333;
+      gap:4px;
+      cursor:pointer;
+    }
+    .nav-item .icon{
+      font-size:20px;
+    }
+
+    /* Responsive layout */
+    .container{
+      max-width:900px;
+      margin:0 auto;
+      width:100%;
+      display:flex;
+      flex-direction:column;
+      min-height:100vh;
+      background:transparent;
+    }
+
+    @media(min-width:900px){
+      .header{ padding:22px 28px }
+      .mood-bar{ padding:18px 28px }
+      .feed{ padding:18px 28px }
+      .card img{ height:360px }
+      .search-wrap input{ width:260px }
+    }
+ 

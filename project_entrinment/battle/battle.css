@@ -1,0 +1,136 @@
+/* =========================
+   DAILY BATTLE – PREMIUM UI
+   ========================= */
+
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+/* Title */
+.battle-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+/* Grid */
+.battle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.battle-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+.battle-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* Card text */
+.battle-card h2 {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.battle-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.battle-card h3 {
+  font-size: 44px;
+  font-weight: 800;
+  margin: 14px 0;
+  color: #2563eb;
+}
+
+/* Winner Highlight */
+.winner {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(135deg, gold, orange) border-box;
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  background: linear-gradient(135deg, gold, orange);
+  color: #000;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* Section title */
+.sub-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 14px;
+}
+
+/* Table */
+.battle-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.battle-table th {
+  text-align: center;
+  color: #475569;
+  font-size: 14px;
+}
+
+.battle-table td {
+  background: #fff;
+  padding: 14px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 15px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+}
+
+/* Winning row */
+.winner-row td {
+  background: linear-gradient(135deg, #fef9c3, #fde68a);
+  font-weight: 700;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .battle-title {
+    font-size: 24px;
+  }
+
+  .battle-card h3 {
+    font-size: 36px;
+  }
+}
